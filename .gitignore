@@ -1,0 +1,87 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+hgface_ven/
+env.bak/
+venv.bak/
+
+# ===== 大模型 / 二进制文件 =====
+*.gguf
+*.onnx
+*.tflite
+*.pkl
+*.pkl.npz
+*.npz
+*.pt
+*.bin
+*.safetensors
+
+# ===== 压缩包 =====
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+
+# ===== 构建产物 =====
+build/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+
+# ===== 日志 =====
+*.log
+logs/
+
+# ===== 数据库 =====
+*.db
+*.sqlite
+*.sqlite3
+
+# ===== 音频 / 视频样本 =====
+*.wav
+*.mp3
+*.mp4
+*.avi
+*.mov
+
+# ===== 第三方子项目 =====
+跌倒检测源码/Odcp/llama.cpp/
+跌倒检测源码/Odcp/llama.cpp.zip
+跌倒检测源码/Odcp/rdk_model_zoo-main/
+跌倒检测源码/Odcp/rdk_model_zoo-main.zip
+
+# ===== 编译出的测试可执行文件 =====
+跌倒检测源码/Odcp/OdAgent/emergency/sim800_test
+跌倒检测源码/Odcp/OdAgent/emergency/sim800_test_sim
+
+# ===== 临时文件 =====
+tmp/
+*.tmp
+*.bak
+*.swp
+
+# ===== IDE / 编辑器 =====
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# ===== 个人输出文件（简历等）=====
+output/
+
+# ===== 运行时缓存 =====
+.asoundrc
+*.lock

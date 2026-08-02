@@ -1,0 +1,15 @@
+kaldi-native-fbank
+librosa
+modelscope
+numpy
+onnx
+onnxruntime
+opencv-python
+paho-mqtt
+picamera2
+psutil
+PyYAML
+requests
+sherpa-onnx
+sounddevice
+tensorflow
